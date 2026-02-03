@@ -1,0 +1,1167 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Online-Training | Passives Einkommen Kickstart 2025</title>
+    <meta name="description" content="Kostenloses Live Online-Training: Lerne, wie du ein langfristiges & vorhersagbares passives Einkommen kickstartest.">
+    
+    <!-- Preload critical resources -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <style>
+        /* ==================== CSS CRITICAL (Above-the-fold) ==================== */
+        :root {
+            --color-bg: #000000;
+            --color-card: #0a0a0a;
+            --color-gold: #FFD700;
+            --color-gold-light: #ffed4e;
+            --color-gold-dark: #b39700;
+            --color-text: #d1d1d1;
+            --color-text-light: #f0f0f0;
+            --color-text-muted: #888888;
+            --color-border: #222222;
+            --color-border-light: #333333;
+            --gradient-gold: linear-gradient(135deg, var(--color-gold) 0%, var(--color-gold-light) 100%);
+            --gradient-gold-dark: linear-gradient(135deg, var(--color-gold-dark) 0%, var(--color-gold) 100%);
+            --shadow-gold: 0 0 20px rgba(255, 215, 0, 0.3);
+            --shadow-lg: 0 10px 40px rgba(0, 0, 0, 0.7);
+            --radius: 8px;
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--color-text);
+            background-color: var(--color-bg);
+            line-height: 1.6;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        
+        h1, h2, h3, h4, .logo {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        /* ==================== HEADER ==================== */
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background-color: rgba(0, 0, 0, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--color-border);
+            padding: 15px 0;
+        }
+        
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 28px;
+            font-weight: 800;
+            color: var(--color-gold);
+            text-decoration: none;
+            letter-spacing: -0.5px;
+        }
+        
+        .logo span {
+            color: var(--color-text-light);
+        }
+        
+        .nav-cta .btn {
+            padding: 12px 28px;
+            font-size: 16px;
+        }
+        
+        /* ==================== VIDEO HERO SECTION ==================== */
+        .video-hero {
+            padding: 40px 0 80px;
+            background: linear-gradient(180deg, #000000 0%, #0a0a0a 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .video-hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 1px;
+            background: var(--gradient-gold);
+            z-index: 2;
+        }
+        
+        .video-container {
+            max-width: 900px;
+            margin: 0 auto 50px;
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: var(--shadow-lg), var(--shadow-gold);
+            position: relative;
+            border: 1px solid rgba(255, 215, 0, 0.2);
+        }
+        
+        .video-wrapper {
+            position: relative;
+            padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
+            height: 0;
+            background-color: #000;
+        }
+        
+        .video-wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+        
+        .video-placeholder {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(45deg, #111111, #1a1a1a);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: var(--color-text);
+            z-index: 1;
+        }
+        
+        .video-placeholder i {
+            font-size: 60px;
+            color: var(--color-gold);
+            margin-bottom: 20px;
+            opacity: 0.8;
+        }
+        
+        .video-placeholder p {
+            font-size: 18px;
+            color: var(--color-text-muted);
+        }
+        
+        .hero-content {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .hero-badge {
+            display: inline-block;
+            background: var(--gradient-gold);
+            color: #000;
+            padding: 10px 24px;
+            border-radius: 50px;
+            font-weight: 700;
+            margin-bottom: 25px;
+            font-size: 16px;
+            letter-spacing: 0.5px;
+        }
+        
+        .hero-title {
+            font-size: 42px;
+            margin-bottom: 25px;
+            color: var(--color-text-light);
+            line-height: 1.1;
+        }
+        
+        .hero-title span {
+            color: var(--color-gold);
+        }
+        
+        .hero-subtitle {
+            font-size: 20px;
+            color: var(--color-text-muted);
+            margin-bottom: 40px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        /* ==================== BUTTONS ==================== */
+        .btn {
+            display: inline-block;
+            padding: 18px 45px;
+            border-radius: 50px;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 700;
+            font-size: 18px;
+            text-decoration: none;
+            border: none;
+            cursor: pointer;
+            transition: var(--transition);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+        
+        .btn-gold {
+            background: var(--gradient-gold);
+            color: #000;
+            box-shadow: 0 4px 15px rgba(255, 215, 0, 0.3);
+        }
+        
+        .btn-gold:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(255, 215, 0, 0.5);
+        }
+        
+        /* ==================== COUNTDOWN TIMER ==================== */
+        .countdown-section {
+            padding: 60px 0;
+            background-color: var(--color-card);
+            border-top: 1px solid var(--color-border);
+            border-bottom: 1px solid var(--color-border);
+        }
+        
+        .countdown-title {
+            text-align: center;
+            font-size: 24px;
+            margin-bottom: 40px;
+            color: var(--color-gold);
+        }
+        
+        .countdown-container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .countdown-box {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--color-border);
+            border-radius: var(--radius);
+            padding: 25px 15px;
+            min-width: 120px;
+            text-align: center;
+            backdrop-filter: blur(10px);
+        }
+        
+        .countdown-value {
+            font-size: 48px;
+            font-weight: 800;
+            font-family: 'Poppins', sans-serif;
+            background: var(--gradient-gold);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            line-height: 1;
+        }
+        
+        .countdown-label {
+            font-size: 14px;
+            color: var(--color-text-muted);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-top: 10px;
+        }
+        
+        /* ==================== CONTENT SECTIONS ==================== */
+        .section {
+            padding: 80px 0;
+        }
+        
+        .section-title {
+            font-size: 36px;
+            margin-bottom: 20px;
+            color: var(--color-text-light);
+            text-align: center;
+        }
+        
+        .section-subtitle {
+            font-size: 18px;
+            color: var(--color-text-muted);
+            margin-bottom: 50px;
+            text-align: center;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        /* ==================== FEATURES GRID ==================== */
+        .features-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        @media (min-width: 768px) {
+            .features-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        
+        .feature-card {
+            background-color: var(--color-card);
+            border-radius: var(--radius);
+            padding: 40px 30px;
+            border: 1px solid var(--color-border);
+            transition: var(--transition);
+            height: 100%;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--color-gold);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .feature-icon {
+            font-size: 42px;
+            margin-bottom: 25px;
+            background: var(--gradient-gold);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        
+        .feature-title {
+            font-size: 24px;
+            margin-bottom: 20px;
+            color: var(--color-text-light);
+        }
+        
+        /* ==================== TESTIMONIALS ==================== */
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        @media (min-width: 768px) {
+            .testimonials-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+        
+        .testimonial-card {
+            background-color: var(--color-card);
+            border-radius: var(--radius);
+            padding: 30px;
+            border: 1px solid var(--color-border);
+            border-left: 4px solid var(--color-gold);
+            transition: var(--transition);
+        }
+        
+        .testimonial-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .stars {
+            color: var(--color-gold);
+            margin-bottom: 20px;
+            font-size: 18px;
+        }
+        
+        .testimonial-text {
+            font-style: italic;
+            margin-bottom: 25px;
+            color: var(--color-text);
+        }
+        
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .author-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: var(--gradient-gold);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            color: #000;
+        }
+        
+        /* ==================== FINAL CTA ==================== */
+        .final-cta {
+            padding: 100px 0;
+            background: linear-gradient(180deg, #0a0a0a 0%, #000000 100%);
+            border-top: 1px solid var(--color-border);
+            border-bottom: 1px solid var(--color-border);
+            text-align: center;
+        }
+        
+        .final-cta .section-title {
+            color: var(--color-gold);
+            margin-bottom: 30px;
+        }
+        
+        /* ==================== REGISTRATION FORM ==================== */
+        .registration-section {
+            padding: 80px 0;
+            background-color: var(--color-card);
+        }
+        
+        .form-container {
+            background-color: rgba(0, 0, 0, 0.5);
+            border-radius: var(--radius);
+            padding: 50px 40px;
+            border: 1px solid var(--color-border);
+            box-shadow: var(--shadow-lg);
+            max-width: 500px;
+            margin: 0 auto;
+        }
+        
+        .form-title {
+            font-size: 28px;
+            margin-bottom: 30px;
+            color: var(--color-gold);
+            text-align: center;
+        }
+        
+        .form-group {
+            margin-bottom: 25px;
+        }
+        
+        .form-label {
+            display: block;
+            margin-bottom: 10px;
+            font-weight: 600;
+            color: var(--color-text);
+        }
+        
+        .form-control {
+            width: 100%;
+            padding: 16px 20px;
+            background-color: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--color-border);
+            border-radius: var(--radius);
+            color: var(--color-text);
+            font-family: 'Inter', sans-serif;
+            font-size: 16px;
+            transition: var(--transition);
+        }
+        
+        .form-control:focus {
+            outline: none;
+            border-color: var(--color-gold);
+            box-shadow: 0 0 0 3px rgba(255, 215, 0, 0.1);
+        }
+        
+        /* ==================== PERFORMANCE OPTIMIZATIONS ==================== */
+        /* Lazy loading for non-critical images */
+        img[data-src] {
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+        
+        img.loaded {
+            opacity: 1;
+        }
+        
+        /* Reduced motion preferences */
+        @media (prefers-reduced-motion: reduce) {
+            *,
+            *::before,
+            *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+                scroll-behavior: auto !important;
+            }
+        }
+        
+        /* ==================== RESPONSIVE DESIGN ==================== */
+        @media (max-width: 992px) {
+            .hero-title {
+                font-size: 36px;
+            }
+            
+            .section {
+                padding: 60px 0;
+            }
+            
+            .section-title {
+                font-size: 32px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .hero-title {
+                font-size: 32px;
+            }
+            
+            .hero-subtitle {
+                font-size: 18px;
+            }
+            
+            .btn {
+                padding: 16px 35px;
+                font-size: 16px;
+            }
+            
+            .countdown-box {
+                min-width: 100px;
+                padding: 20px 10px;
+            }
+            
+            .countdown-value {
+                font-size: 36px;
+            }
+            
+            .form-container {
+                padding: 40px 25px;
+            }
+            
+            .testimonials-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .hero-title {
+                font-size: 28px;
+            }
+            
+            .hero-badge {
+                font-size: 14px;
+                padding: 8px 20px;
+            }
+            
+            .countdown-container {
+                gap: 10px;
+            }
+            
+            .countdown-box {
+                min-width: 80px;
+                padding: 15px 8px;
+            }
+            
+            .countdown-value {
+                font-size: 28px;
+            }
+            
+            .section-title {
+                font-size: 28px;
+            }
+        }
+        
+        /* ==================== CSS NON-CRITICAL (Footer from your file) ==================== */
+    </style>
+    
+    <!-- Inline critical footer CSS (from your file) -->
+    <style>
+        /* Footer styles from your file - adapted for gold theme */
+        .footer-wrapper {
+            background-color: #000;
+            padding: 60px 20px;
+        }
+        
+        .footer-nav {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            margin-bottom: 50px;
+        }
+        
+        .footer-column h4 {
+            color: #FFD700; /* Gold color for headings */
+            font-size: 13px;
+            font-weight: 600;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .footer-column ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        
+        .footer-column ul li {
+            font-size: 13px;
+            color: #d1d1d1;
+            margin-bottom: 12px;
+            transition: color 0.3s;
+        }
+        
+        .footer-column ul li:hover {
+            color: #FFD700; /* Gold on hover */
+        }
+        
+        .legal-section {
+            border-top: 1px solid #222;
+            padding-top: 30px;
+        }
+        
+        .social-bar {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 25px;
+        }
+        
+        .social-icon {
+            width: 28px;
+            height: 28px;
+            background-color: #FFD700; /* Gold background */
+            color: #000; /* Black icon */
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            font-weight: bold;
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+        
+        .social-icon:hover {
+            background-color: #ffed4e; /* Lighter gold on hover */
+            transform: translateY(-3px);
+        }
+        
+        .legal-text {
+            font-size: 12px;
+            line-height: 1.8;
+            color: #888;
+            text-align: justify;
+        }
+        
+        .legal-text p {
+            margin-bottom: 18px;
+        }
+        
+        .legal-text strong {
+            color: #FFD700; /* Gold for strong text */
+            display: block;
+            margin-top: 25px;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .document-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 40px;
+            padding: 25px 0;
+            border-top: 1px solid #333;
+            border-bottom: 1px solid #333;
+            background-color: #050505;
+        }
+        
+        .doc-link {
+            color: #FFD700; /* Gold links */
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+            flex: 1;
+            text-align: center;
+            transition: all 0.3s ease;
+            letter-spacing: 0.5px;
+        }
+        
+        .doc-link:hover {
+            color: #ffed4e; /* Lighter gold on hover */
+            text-decoration: underline;
+        }
+        
+        .doc-link:not(:last-child) {
+            border-right: 1px solid #222;
+        }
+        
+        .copyright {
+            margin-top: 30px;
+            color: #555;
+            font-size: 11px;
+            text-align: center;
+        }
+        
+        @media (max-width: 768px) {
+            .footer-nav {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .document-row {
+                flex-direction: column;
+                gap: 20px;
+                text-align: center;
+            }
+            
+            .doc-link:not(:last-child) {
+                border-right: none;
+                border-bottom: 1px solid #222;
+                padding-bottom: 15px;
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container nav-container">
+            <a href="#" class="logo">S2T<span>.</span></a>
+            <div class="nav-cta">
+                <a href="#register" class="btn btn-gold">Jetzt kostenlos sichern</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Video Hero Section -->
+    <section class="video-hero">
+        <div class="container">
+            <div class="video-container">
+                <div class="video-wrapper">
+                    <!-- YouTube video embed -->
+                    <iframe 
+                        src="https://www.youtube.com/embed/9bZkp7q19f0?rel=0&modestbranding=1&autohide=1&showinfo=0&controls=1" 
+                        title="Webinar Preview Video"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen
+                        loading="lazy">
+                    </iframe>
+                    <div class="video-placeholder" style="display: none;">
+                        <i class="fas fa-play-circle"></i>
+                        <p>Video wird geladen...</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-content">
+                <span class="hero-badge"><i class="fas fa-bolt"></i> Kostenloses Live Online-Training am 30. Sept. 2025</span>
+                <h1 class="hero-title">LERNE, WIE DU EIN <span>LANGFRISTIGES & VORHERSAGBARES</span> PASSIVES EINKOMMEN KICKSTARTEST</h1>
+                <p class="hero-subtitle">Mein Live Online-Training beginnt in…</p>
+                
+                <div class="countdown-container">
+                    <div class="countdown-box">
+                        <div class="countdown-value" id="days">00</div>
+                        <div class="countdown-label">Tage</div>
+                    </div>
+                    <div class="countdown-box">
+                        <div class="countdown-value" id="hours">00</div>
+                        <div class="countdown-label">Stunden</div>
+                    </div>
+                    <div class="countdown-box">
+                        <div class="countdown-value" id="minutes">00</div>
+                        <div class="countdown-label">Minuten</div>
+                    </div>
+                    <div class="countdown-box">
+                        <div class="countdown-value" id="seconds">00</div>
+                        <div class="countdown-label">Sekunden</div>
+                    </div>
+                </div>
+                
+                <a href="#register" class="btn btn-gold">Kostenfreien Platz sichern <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Countdown & Urgency Section -->
+    <section class="countdown-section">
+        <div class="container">
+            <h2 class="countdown-title">LIVE ONLINE FOREDRAG BEGYNDER OM:</h2>
+            <div class="countdown-container" id="finalCountdown">
+                <!-- JS will populate this -->
+            </div>
+            <p class="section-subtitle">250 Plätze verfügbar. Die Registrierung schließt, wenn der Timer abläuft.</p>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Die Revolution in 2025</h2>
+            <p class="section-subtitle">Wie Du dein passives Einkommen in 2025 kickstartest</p>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-robot"></i></div>
+                    <h3 class="feature-title">Ein realistisches Einkommen auf Autopilot</h3>
+                    <p>Du lernst, wie du eine langfristige und vorhersagbare Einnahmequelle startest, die ohne Kunden, ohne Trends und ohne deine ständige Anwesenheit auskommt, sie läuft zu 100% auf Autopilot. Es ist keine vorherige Erfahrung erforderlich.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-bolt"></i></div>
+                    <h3 class="feature-title">Top System für passives Einkommen</h3>
+                    <p>Die Abkürzung für deine finanzielle Unabhängigkeit. Ich zeige dir Schritt für Schritt die Abkürzung, die Hunderte meiner Mitglieder bereits nutzen. Du lernst, wie du die Märkte für dich arbeiten lässt, anstatt deine Zeit für Geld zu tauschen.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bonus Section -->
+    <section class="section" style="background-color: var(--color-card);">
+        <div class="container">
+            <h2 class="section-title"><i class="fas fa-gift"></i> Exklusiv für Live-Teilnehmer</h2>
+            <p class="section-subtitle">Als Dankeschön für deine Teilnahme verlose ich am Ende des Live-Trainings exklusive Boni.</p>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <h3 class="feature-title">Gratis Giveaway</h3>
+                    <p>Einer der Teilnehmer wird die Chance auf ein kostenloses Funded Konto im Wert von <strong style="color: var(--color-gold);">100.000€</strong> bekommen. Deine Chance, mit großem Kapital zu handeln, ohne eigenes Risiko. Dein unfairer Vorteil.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <h3 class="feature-title">Bonus: Trading-Community 🎉</h3>
+                    <p>Eine kostenlose Einladung in Deutschlands bestbewertete Trading-Community mit <strong style="color: var(--color-gold);">1539+ aktiven deutschen Nutzern</strong>. Lerne von den Besten und tausche dich aus.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Das sagen unsere Mitglieder</h2>
+            
+            <div class="testimonials-grid">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Herausragende Erfahrung. Das System ist konsistent und der Support vom Team ist erstklassig."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">AK</div>
+                        <div>
+                            <strong style="color: var(--color-text-light);">Amalie K.</strong>
+                            <div style="color: var(--color-text-muted); font-size: 14px;">★★★★★</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Es ist beeindruckend, wie präzise die Vorhersagen des Systems sind. Ich bin sehr zufrieden!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">JL</div>
+                        <div>
+                            <strong style="color: var(--color-text-light);">Jonas L.</strong>
+                            <div style="color: var(--color-text-muted); font-size: 14px;">★★★★★</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Die Lernmaterialien und die Anleitung haben das Investieren so viel einfacher gemacht. Super Support!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SM</div>
+                        <div>
+                            <strong style="color: var(--color-text-light);">Sofie M.</strong>
+                            <div style="color: var(--color-text-muted); font-size: 14px;">★★★★★</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="final-cta">
+        <div class="container">
+            <h2 class="section-title">Letzte Chance! Kickstart für dein passives Einkommen 2025</h2>
+            <p class="section-subtitle">Lerne, wie meine Community jeden Monat sechsstellige Gewinne auf Autopilot erzielt, egal ob Anfänger oder erfahrener Trader.</p>
+            <a href="#register" class="btn btn-gold" style="font-size: 20px; padding: 22px 50px;">
+                <i class="fas fa-lock"></i> Kostenlosen Platz jetzt reservieren
+            </a>
+        </div>
+    </section>
+
+    <!-- Registration Form -->
+    <section id="register" class="registration-section">
+        <div class="container">
+            <div class="form-container">
+                <h2 class="form-title">Trag dich hier für das kostenlose Training ein</h2>
+                <p class="section-subtitle" style="margin-bottom: 30px;">Sichere dir deinen Platz bevor der Countdown abläuft.</p>
+                
+                <form id="registrationForm">
+                    <div class="form-group">
+                        <label for="name" class="form-label">Dein Name</label>
+                        <input type="text" id="name" class="form-control" placeholder="Max Mustermann" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email" class="form-label">Deine E-Mail-Adresse</label>
+                        <input type="email" id="email" class="form-control" placeholder="max@beispiel.de" required>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-gold" style="width: 100%; font-size: 18px;">
+                        <i class="fas fa-check-circle"></i> Jetzt kostenlos anmelden
+                    </button>
+                    
+                    <p style="margin-top: 20px; font-size: 14px; color: var(--color-text-muted); text-align: center;">
+                        Wir respektieren deine Privatsphäre. Du kannst dich jederzeit abmelden.
+                    </p>
+                </form>
+                
+                <div id="successMessage" style="display: none; margin-top: 20px; padding: 15px; background: rgba(255, 215, 0, 0.1); border-radius: var(--radius); border-left: 4px solid var(--color-gold);">
+                    <strong style="color: var(--color-gold);">Erfolg!</strong> Danke für deine Anmeldung. Du erhältst gleich eine Bestätigungs-E-Mail.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (from your file) -->
+    <footer class="footer-wrapper">
+        <div class="container">
+            
+            <div class="footer-nav">
+                <div class="footer-column">
+                    <h4>Product</h4>
+                    <ul><li>Forex</li><li>Metals</li><li>Indices</li><li>Bonds</li></ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Platforms</h4>
+                    <ul><li>App</li><li>MT4</li><li>MT5</li><li>WebTrader</li></ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Learn</h4>
+                    <ul><li>Academy</li><li>Webinar</li><li>Tutorials</li></ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Corporate</h4>
+                    <ul><li>About Us</li><li>Contact</li><li>ESG</li></ul>
+                </div>
+            </div>
+
+            <div class="legal-section">
+                <div class="social-bar">
+                    <a href="#" class="social-icon">f</a>
+                    <a href="#" class="social-icon">𝕏</a>
+                    <a href="#" class="social-icon">in</a>
+                    <a href="#" class="social-icon">o</a>
+                    <a href="#" class="social-icon">▶</a>
+                    <a href="#" class="social-icon">d</a>
+                    <a href="#" class="social-icon">t</a>
+                </div>
+
+                <div class="legal-text">
+                    <p><strong style="color: #FFD700;">[BRAND]</strong> is a marketing/affiliate business registered at #10 Manoel Street, Castries, St.Lucia. Content is for informational and promotional purposes only.</p>
+                    
+                    <p>We are not the broker, not financial advisers, and we do not execute orders, manage accounts, or hold client funds. Client funds are held by the broker (the relevant legal entity) in segregated client/trust accounts where applicable and as described in the broker's legal documents.</p>
+
+                    <p>Depending on the broker entity and your jurisdiction, you may have access to independent dispute resolution through The Financial Commission and its Compensation Fund (e.g., up to €20,000 per complaint, subject to terms).</p>
+
+                    <p>Certain broker entities may also maintain excess-of-loss insurance arranged via an insurance broker and underwritten in the Lloyd's market, with coverage up to USD 1,000,000 per claim/account, subject to eligibility, policy terms, exclusions, and limitations (this does not cover trading losses and does not imply guaranteed performance).</p>
+
+                    <p>We may receive compensation if you open an account or trade via our links/IDs. Any regulatory references relate solely to the broker and its relevant legal entity. We actively but not exclusively work with the following Brokerage Companies.</p>
+
+                    <strong>Risk Warning :</strong>
+                    <p>Trading derivatives carries significant risks. It is not suitable for all investors and if you are a professional client, you could lose substantially more than your initial investment. When acquiring our derivative products, you have no entitlement, right or obligation to the underlying financial assets. Past performance is no indication of future performance and tax laws are subject to change. The information on this website is general in nature and doesn't take into account your personal objectives, financial circumstances, or needs. Accordingly, before acting on the advice, you should consider whether the advice is suitable for you having regard to your objectives, financial situation and needs. We encourage you to seek independent advice if necessary. Please read our legal documents and ensure that you fully understand the risks before you make any trading decisions.</p>
+
+                    <strong>Regional Restrictions :</strong>
+                    <p>We do not offer our services to residents of certain jurisdictions such as United States and to jurisdictions on the FATF and EU/UN sanctions lists.</p>
+
+                    <p>The information on this site and the products and services offered are not intended for distribution to any person in any country or jurisdiction where such distribution or use would be contrary to local law or regulation. While the Authority has granted a securities or derivatives investment business licence to the Licensee, the Authority does not endorse or vouch for the merits of the products offered by the Licensee.</p>
+                    
+                    <div class="document-row">
+                        <a href="legal-notice.pdf" class="doc-link" download>LEGAL NOTICE</a>
+                        <a href="imprint.pdf" class="doc-link" download>IMPRINT</a>
+                        <a href="terms-conditions.pdf" class="doc-link" download>TERMS & CONDITIONS</a>
+                        <a href="data-privacy.pdf" class="doc-link" download>DATA PRIVACY</a>
+                    </div>
+
+                    <div class="copyright">Copyright © 2026 [BRAND]. All Rights Reserved.</div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript (optimized for performance) -->
+    <script>
+        // Performance: Defer non-critical JavaScript
+        document.addEventListener('DOMContentLoaded', function() {
+            
+            // Countdown Timer
+            function updateCountdown() {
+                // Set target date to Sept 30, 2025, 20:00
+                const targetDate = new Date('September 30, 2025 20:00:00').getTime();
+                const now = new Date().getTime();
+                const distance = targetDate - now;
+
+                if (distance < 0) {
+                    document.querySelectorAll('.countdown-value').forEach(el => el.innerText = '00');
+                    return;
+                }
+
+                const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+                document.getElementById('days').innerText = days.toString().padStart(2, '0');
+                document.getElementById('hours').innerText = hours.toString().padStart(2, '0');
+                document.getElementById('minutes').innerText = minutes.toString().padStart(2, '0');
+                document.getElementById('seconds').innerText = seconds.toString().padStart(2, '0');
+            }
+
+            // Initialize and update countdown every second
+            updateCountdown();
+            const countdownInterval = setInterval(updateCountdown, 1000);
+
+            // Form Submission
+            const registrationForm = document.getElementById('registrationForm');
+            if (registrationForm) {
+                registrationForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    const submitBtn = this.querySelector('button[type="submit"]');
+                    const originalText = submitBtn.innerHTML;
+
+                    // Show loading state
+                    submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Wird verarbeitet...';
+                    submitBtn.disabled = true;
+
+                    // Simulate API call (in production, this would be a real API call)
+                    setTimeout(() => {
+                        // Show success message
+                        const successMsg = document.getElementById('successMessage');
+                        if (successMsg) {
+                            successMsg.style.display = 'block';
+                        }
+                        
+                        // Reset form
+                        this.reset();
+                        
+                        // Reset button
+                        submitBtn.innerHTML = originalText;
+                        submitBtn.disabled = false;
+                        
+                        // Scroll to success message
+                        if (successMsg) {
+                            successMsg.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                        }
+                    }, 1500);
+                });
+            }
+
+            // Performance: Lazy load images
+            const lazyLoadImages = () => {
+                const images = document.querySelectorAll('img[data-src]');
+                
+                const imageObserver = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            const img = entry.target;
+                            img.src = img.getAttribute('data-src');
+                            img.classList.add('loaded');
+                            imageObserver.unobserve(img);
+                        }
+                    });
+                }, {
+                    rootMargin: '50px 0px',
+                    threshold: 0.1
+                });
+                
+                images.forEach(img => imageObserver.observe(img));
+            };
+            
+            // Initialize lazy loading
+            lazyLoadImages();
+            
+            // Performance: Optimize scroll events
+            let scrollTimeout;
+            window.addEventListener('scroll', () => {
+                if (!scrollTimeout) {
+                    scrollTimeout = setTimeout(() => {
+                        scrollTimeout = null;
+                        // Any scroll-based logic here
+                    }, 100);
+                }
+            }, { passive: true });
+            
+            // Video optimization: Lazy load iframe
+            const videoIframe = document.querySelector('.video-wrapper iframe');
+            if (videoIframe) {
+                // Set loading attribute for lazy loading
+                videoIframe.setAttribute('loading', 'lazy');
+                
+                // Handle video placeholder
+                const videoPlaceholder = document.querySelector('.video-placeholder');
+                videoIframe.addEventListener('load', () => {
+                    if (videoPlaceholder) {
+                        videoPlaceholder.style.display = 'none';
+                    }
+                });
+            }
+        });
+
+        // Performance: Preload critical resources
+        window.addEventListener('load', function() {
+            // Font loading optimization
+            if ('fonts' in document) {
+                document.fonts.ready.then(() => {
+                    document.body.classList.add('fonts-loaded');
+                });
+            }
+            
+            // RequestIdleCallback for non-critical tasks
+            if ('requestIdleCallback' in window) {
+                requestIdleCallback(() => {
+                    // Non-critical tasks here
+                });
+            }
+        });
+    </script>
+    
+    <!-- Font Awesome Icons (loaded async) -->
+    <script>
+        // Load Font Awesome asynchronously
+        (function() {
+            const faScript = document.createElement('script');
+            faScript.src = 'https://kit.fontawesome.com/a5a5b5e5b5.js';
+            faScript.crossOrigin = 'anonymous';
+            faScript.async = true;
+            document.head.appendChild(faScript);
+        })();
+    </script>
+</body>
+</html>
